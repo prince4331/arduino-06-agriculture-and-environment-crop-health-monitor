@@ -1,5 +1,7 @@
 ﻿# Crop Health Monitor
 
+![Platform](https://img.shields.io/badge/platform-Arduino-1f6feb) ![Focus](https://img.shields.io/badge/focus-Agriculture-green) ![Status](https://img.shields.io/badge/status-Active-success)
+
 Blynk-enabled farm node that logs temperature, humidity, soil moisture, and PIR-triggered security alerts.
 
 ## Original Folder
